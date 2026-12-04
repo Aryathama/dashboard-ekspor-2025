@@ -1,0 +1,12 @@
+Item,Detail
+Generated,2026-12-01 10:35
+Year,2025
+Provinces,"JAWA TIMUR, BALI, NUSA TENGGARA BARAT, NUSA TENGGARA TIMUR"
+Measure,"Export value (FOB, USD) as published by the source. This is NOT profit or margin; no cost data exists in it."
+Units,Source values multiplied by 1 to obtain USD (config recap.units_multiplier).
+Province basis,Take from the source document: origin of goods vs loading port give different numbers. Confirm and write it here.
+Source file,export_province.pdf
+Clusters,"10 broad product clusters built by merging HS chapters (reference/hs_cluster_map.csv, editable). Mapping is by product (HS chapter), not by the exporting company's sector."
+Parent/child HS codes,"If a chapter had both short and long codes, only the longest level was kept to avoid double counting."
+Shares,Cluster and HS shares use the sum of HS rows; country shares use the sum of country rows. See Reconciliation.
+Unmapped chapters,Listed in data/interim/unmapped_hs.csv if any (assigned to cluster 10).
